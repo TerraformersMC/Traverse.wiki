@@ -14,8 +14,8 @@ The Autumnal Woods generate in temperate climates and also 1/4 as frequent in co
 The Autumnal Woods are similar to the [Forest](https://minecraft.gamepedia.com/Forest) in terms of climate, but the fallen dead leaves on the ground gives the appearance of a yellower grass color.
 
 ## Trivia
-The Autumnal Woods is a biome inspired by the mod [Extra Biomes](https://web.archive.org/web/20170611062309/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279933-1-1-ssp-smp-extrabiomes-v1-51-discontinued), which looked like this:
+The Autumnal Woods is a biome inspired by the mod [Extra Biomes](https://web.archive.org/web/20170611062309/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279933-1-1-ssp-smp-extrabiomes-v1-51-discontinued), the Autumn Forest, which looked like this:
 
-<img src="https://i.imgur.com/1swsmHI.jpg" width="600" title="Extra Biomes' Autumnal Woods">
+<img src="https://i.imgur.com/1swsmHI.jpg" width="600" title="Extra Biomes' Autumn Forest">
 
 > Image credit: Original Extra Biomes creator, MrFibre
