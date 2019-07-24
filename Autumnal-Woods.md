@@ -18,4 +18,4 @@ The Autumnal Woods are a biome inspired by the mod [Extra Biomes](https://web.ar
 
 <img src="https://i.imgur.com/1swsmHI.jpg" width="600" title="Extra Biomes' Autumnal Woods">
 
-> Image credit: Original Extra Biomes creator, aivukuro
+> Image credit: Original Extra Biomes creator, MrFibre
