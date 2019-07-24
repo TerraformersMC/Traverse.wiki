@@ -7,7 +7,7 @@ The Arid Highlands provides balance to the savanna with its significantly higher
 
 ## Generation
 
-The Arid Highlands (`traverse:arid_highlands`) generates in the same places you'll find the [Savanna](https://minecraft.gamepedia.com/Savanna), in dry climates.
+The Arid Highlands (`traverse:arid_highlands`) generates in the same places you'll find the [Savanna](https://minecraft.gamepedia.com/Savanna); in dry climates.
 
 ## Climate
 
