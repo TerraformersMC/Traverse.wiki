@@ -1,3 +1,6 @@
+### Discord
+https://discord.gg/jEGF5fb
+
 ### Biomes
 <ul>
   <li><a href="https://github.com/TerraformersMC/Traverse/wiki/Arid-Highlands">Arid Highlands</a></li>
