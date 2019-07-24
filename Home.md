@@ -3,7 +3,7 @@ Take a look at our following wiki pages, both for development and general inform
 
 ## Biomes
 Note: Some biomes are combined under a single name because of relation or similarity.
->Notice something missing? Give us a shout on our discord: https://discord.gg/jEGF5fb
+> Notice something missing? Give us a shout on our discord: https://discord.gg/jEGF5fb
 
 <ul>
   <li><a href="https://github.com/TerraformersMC/Traverse/wiki/Arid-Highlands">Arid Highlands</a></li>
