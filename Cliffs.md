@@ -1,7 +1,7 @@
 # Cliffs
 ![Cliffs Image](https://i.imgur.com/TUfmU5v.png)
 
-> The Cliffs Biome, or more formally, Clifford T. Raverse, was wildly misunderstood as a child, but soon overshadowed his peers. Compared to the Cliffs, Mountains are *nothing*.
+> The Cliffs biome, or more formally, Clifford T. Raverse, was wildly misunderstood as a child, but soon overshadowed his peers. Compared to the Cliffs, Mountains are *nothing*.
 
 The Cliffs is a very tall mountain with an inner valley of [Rolling Hills](https://github.com/TerraformersMC/Traverse/wiki/Rolling-Hills). The Rolling Hills inside look like this:
 
