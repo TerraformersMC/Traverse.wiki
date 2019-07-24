@@ -1,7 +1,7 @@
 # Rolling Hills
 ![Rolling Hills Image](https://i.imgur.com/ROnZzvZ.png)
 
-> Quirky comment
+> If you put your hand close enough, you can feel the heat radiating off the nuclear grass.
 
 General Info
 
