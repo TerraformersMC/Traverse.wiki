@@ -1,4 +1,4 @@
-###Biomes
+### Biomes
 <ul>
   <li><a href="https://github.com/TerraformersMC/Traverse/wiki/Arid-Highlands">Arid Highlands</a></li>
   <li><a href="https://github.com/TerraformersMC/Traverse/wiki/Autumnal-Woods">Autumnal Woods</a></li>
