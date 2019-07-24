@@ -1,6 +1,6 @@
 # Mini Jungle
 
-![Mini Jungle Image](https://i.imgur.com/uEz7TAM.png)
+<img src="https://i.imgur.com/uEz7TAM.png" width="98.5%" title="Mini Jungle Image">
 <img src="https://i.imgur.com/8Y8bslt.png" width="49%" title="Mini Jungle Image">
 <img src="https://i.imgur.com/XNtOl7J.png" width="49%" title="Mini Jungle Image">
 
