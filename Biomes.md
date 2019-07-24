@@ -1,5 +1,5 @@
 # Biomes
-
+Note: Some biomes are combined under a single name because of relation or similarity.
 >Notice something missing? Give us a shout on our discord: https://discord.gg/jEGF5fb
 
 ### Added in v1.0.0:
