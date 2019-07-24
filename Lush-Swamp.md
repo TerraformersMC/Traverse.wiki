@@ -1,7 +1,7 @@
 # Lush Swamp
 ![Lush Swamp Image](https://i.imgur.com/K6AtO2l.png)
 
-> Quirky comment
+> Greetings from M. Gandhi, ruler and King of the Indians... Our words are backed with NUCLEAR WEAPONS!
 
 General Info
 
