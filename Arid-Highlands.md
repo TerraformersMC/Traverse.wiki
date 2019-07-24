@@ -11,4 +11,4 @@ The Arid Highlands (`traverse:arid_highlands`) generates in the same places you'
 
 ## Climate
 
-The Arid Highlands, despite being significantly warmer than the [Savanna](https://minecraft.gamepedia.com/Savanna) biome, is more humid than it and the [Desert](https://minecraft.gamepedia.com/Desert); that is why the grass is a more green color.
+The Arid Highlands, despite the warmth of the [Desert](https://minecraft.gamepedia.com/Desert), it is able to sustain the [Acacia trees](https://minecraft.gamepedia.com/Acacia_tree) of the [Savanna](https://minecraft.gamepedia.com/Savanna) biome. The Arid Highlands' higher humidity gives the grass a greener color.
