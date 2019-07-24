@@ -6,11 +6,16 @@
 The Autumnal Woods is a variety of the [Forest](https://minecraft.gamepedia.com/Forest) with multiple colors of autumnal trees. The autumnal trees come in *red*, *orange*, *yellow*, and *brown*. The Autumnal Woods also feature plain old [Oak trees](https://minecraft.gamepedia.com/Tree#Oak_tree) to provide a fifth color.
 
 ## Generation
-
 The Autumnal Woods generate in temperate climates and also 1/4 as frequent in cool climates. The biome generates in two parts:
 * Autumnal Woods (`traverse:autumnal_woods`): The primary biome, akin to the [Forest](https://minecraft.gamepedia.com/Forest).
 * Autumnal Wooded Hills (`traverse:autumnal_wooded_hills`): A type of Autumnal Woods with a higher elevation, akin to the [Wooded Hills](https://minecraft.gamepedia.com/Forest#Wooded_Hills).
 
 ## Climate
-
 The Autumnal Woods are similar to the [Forest](https://minecraft.gamepedia.com/Forest) in terms of climate, but the fallen dead leaves on the ground gives the appearance of a yellower grass color.
+
+## Trivia
+The Autumnal Woods are a biome inspired by the mod Extra Biomes, which looked like this:
+
+<img src="https://i.imgur.com/1swsmHI.jpg" width="600" title="Extra Biomes' Autumnal Woods">
+
+> Image credit: Original Extra Biomes creator, aivukuro
