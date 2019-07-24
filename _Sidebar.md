@@ -1,4 +1,4 @@
-### Discord
+### Discord Server
 https://discord.gg/jEGF5fb
 
 ### Biomes
