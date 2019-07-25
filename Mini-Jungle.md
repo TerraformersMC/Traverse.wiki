@@ -14,7 +14,7 @@ The Mini Jungle (`traverse:mini_jungle`) can generate in two ways: it can either
 
 ## Climate
 
-The climate of the Mini Jungle is close to that of the [Jungle](https://minecraft.gamepedia.com/Jungle), however the water is green because it looks cool, dammit.
+The climate of the Mini Jungle is close to that of the [Jungle](https://minecraft.gamepedia.com/Jungle), however the water is green because ~~some scientific reason~~ it looks cool, dammit.
 
 ## Trivia
 The Mini Jungle is a biome inspired by a biome from the mod [Extra Biomes](https://web.archive.org/web/20170611062309/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279933-1-1-ssp-smp-extrabiomes-v1-51-discontinued), the Mini Jungle, which looked like this:
