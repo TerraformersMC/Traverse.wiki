@@ -12,7 +12,7 @@ The High Coniferous Forest is nearly identical to the normal Coniferous Forest, 
 
 ## Generation
 ### Coniferous Forest
-The Coniferous Forest generates less often than a [Forest](https://minecraft.gamepedia.com/Forest) in temperate climates (4/5 as often), while in cool climates it can generate rarely.
+The Coniferous Forest generates less often than a [Forest](https://minecraft.gamepedia.com/Forest) in temperate climates (4/5 as often), while in cool climates it can generate rarely:
 * Coniferous Forest (`traverse:coniferous_forest`): the base Coniferous Forest biome with moderate height and height variation.
 * Coniferous Wooded Hills (`traverse:coniferous_wooded_hills`): the raised variant of the Coniferous Forest.
 
