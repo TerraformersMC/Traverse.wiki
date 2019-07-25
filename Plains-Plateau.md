@@ -1,7 +1,7 @@
 # Plains Plateau
 ![Plains Plateau Image](https://i.imgur.com/V9tz1NB.png)
 
-> *extrudes plains*
+> *extrudes plains vertically*
 
 The Plains Plateau is basically a [Plains](https://minecraft.gamepedia.com/Plains) biome at a higher elevation. The biome is bordered by the Rocky Edge biome:
 
