@@ -1,7 +1,7 @@
 # Lush Swamp
 ![Lush Swamp Image](https://i.imgur.com/K6AtO2l.png)
 
-> Greetings from M. Gandhi, ruler and King of the Indians... Our words are backed with NUCLEAR WEAPONS!
+> Greetings from M. Gandhi, ruler and King of the Indians... Our words are backed with NUCLEAR ~~WEAPONS~~ GRASS!
 
 The Lush Swamp is a variation of the [Swamp](https://minecraft.gamepedia.com/Swamp) biome that has greener grass and taller trees.
 
