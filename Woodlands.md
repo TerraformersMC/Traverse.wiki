@@ -3,15 +3,15 @@
 
 > Quirky comment
 
-General Info
+The Woodlands is densely populated with [Oak trees](https://minecraft.gamepedia.com/Tree#Oak_tree), fallen oak trees, and Oak shrubs. The ground is fairly flat, but it also has some slight hills here and there.
 
 ## Generation
 
-Generation info
+The Woodlands (`traverse:woodlands`) generate in dry, cool, and temperate climates at the same frequency of [Plains](https://minecraft.gamepedia.com/Plains).
 
 ## Climate
 
-Climate info
+The Woodlands is drier than the [Forest](https://minecraft.gamepedia.com/Forest) biome, giving it the less vibrant grass.
 
 ## Trivia
 The Woodlands is a biome inspired by a biome from the mod [Extra Biomes](https://web.archive.org/web/20170611062309/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279933-1-1-ssp-smp-extrabiomes-v1-51-discontinued), the Woodlands, which looked like this:
