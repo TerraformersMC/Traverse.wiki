@@ -1,7 +1,7 @@
 # Meadow
 ![Meadow Image](https://i.imgur.com/PT14CHK.png)
 
-> I left my computer for a bit and when I came back someone turned all the plain biomes bright green!
+> I left my computer for a bit and when I came back someone turned all the plains biomes bright green!
 
 The Meadow is a lush grassland, reminiscent of the [Plains](https://minecraft.gamepedia.com/Plains) but flatter and greener. The occasional tree breaks up the monotony of a green field.
 
