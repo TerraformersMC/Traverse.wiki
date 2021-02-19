@@ -1,5 +1,5 @@
 # Rolling Hills
-![Rolling Hills Image](images/ROnZzvZ.png)
+![Rolling Hills Image](images/rolling-hills-3.png)
 
 > If you put your hand close enough, you can feel the heat radiating off the nuclear grass.
 

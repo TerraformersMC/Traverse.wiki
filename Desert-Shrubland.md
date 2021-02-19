@@ -1,5 +1,5 @@
 # Desert Shrubland
-![Desert Shrubland Image](images/LL58I9z.png)
+![Desert Shrubland Image](images/desert-shrubland-2.png)
 
 > Shrubby, not shabby.
 

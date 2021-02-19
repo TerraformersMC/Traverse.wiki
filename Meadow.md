@@ -1,5 +1,5 @@
 # Meadow
-![Meadow Image](images/PT14CHK.png)
+![Meadow Image](images/meadow.png)
 
 > I left my computer for a bit and when I came back someone turned all the plains biomes bright green!
 

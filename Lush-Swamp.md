@@ -1,5 +1,5 @@
 # Lush Swamp
-![Lush Swamp Image](images/K6AtO2l.png)
+![Lush Swamp Image](images/lush-swamp-1.png)
 
 > Greetings from M. Gandhi, ruler and King of the Indians... Our words are backed with NUCLEAR ~~WEAPONS~~ GRASS!
 

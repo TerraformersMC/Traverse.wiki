@@ -7,3 +7,7 @@ Take a look at our following wiki pages, both for development and general inform
 ## General Info
 
 * [Biomes](Biomes)
+
+## Showcase
+
+* [Image Gallery](Gallery)

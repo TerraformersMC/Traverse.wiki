@@ -1,5 +1,5 @@
 # Arid Highlands
-![Arid Highlands Image](images/6GDpxuW.png)
+![Arid Highlands Image](images/arid-highlands.png)
 
 > Do you find Savannas a bit...yellow? Do you find yourself dehydrated exploring the vast deserts? Look no further than the Arid Highlands! Order now and we'll double your greenery!
 

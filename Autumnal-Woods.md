@@ -1,5 +1,5 @@
 # Autumnal Woods
-![Autumnal Woods Image](images/2adPxSb.png)
+![Autumnal Woods Image](images/autumnal-woods-2.png)
 
 > Summer's always a bit hot, winter a bit cold. Spring spells nothing but allergies. You know what that leaves? Autumn. The Autumnal Woods got the memo and are autumn *all year long*!
 

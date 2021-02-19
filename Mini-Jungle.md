@@ -1,7 +1,7 @@
 # Mini Jungle
 
-<img src="images/uEz7TAM.png" width="98.45%" title="Mini Jungle Image">
-<img src="images/8Y8bslt.png" width="49%" title="Mini Jungle Image">
+<img src="images/mini-jungle-4.png" width="98.45%" title="Mini Jungle Image">
+<img src="images/mini-jungle-3.png" width="49%" title="Mini Jungle Image">
 <img src="images/XNtOl7J.png" width="49%" title="Mini Jungle Image">
 
 > It's sometimes not so mini.

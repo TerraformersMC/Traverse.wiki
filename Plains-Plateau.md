@@ -6,7 +6,7 @@
 The Plains Plateau is basically a [Plains](https://minecraft.gamepedia.com/Plains) biome at a higher elevation. The biome is bordered by the Rocky Edge biome:
 
 ## Rocky Edge
-![Rocky Edge Image](images/0CHkUNx.png)
+![Rocky Edge Image](images/rocky-edge-and-plains-plateau-1.png)
 
 The Rocky Edge biome transitions the height between the Plains Plateau and other biomes. Its height is substantially lower and is surfaced with [Stone](https://minecraft.gamepedia.com/Stone) and boulders. 
 

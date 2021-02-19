@@ -1,5 +1,5 @@
 # Wooded Island
-![Wooded Island Image](images/dzcfgL6.png)
+![Wooded Island Image](images/wooded-island-2.png)
 
 > Straight outta 2010!
 

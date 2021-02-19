@@ -1,12 +1,12 @@
 # Snowy Coniferous Forest
-![Snowy Coniferous Forest Image](images/6KPqp6p.png)
+![Snowy Coniferous Forest Image](images/snowy-coniferous-forest-2.png)
 
 > Like the [other one](Coniferous-Forest), but uh, snowy!
 
 The Snowy Coniferous Forest biome is home to the Fir tree, a tall but thin tree with dark logs and leaves. Fir trees can vary greatly in height from about 15 to 30 blocks tall! The base Snowy Coniferous Forest biome has a moderate height, but the Snowy Coniferous Wooded Hills biome has a much higher elevation.
 
 ## Snowy High Coniferous Forest
-![Snowy High Coniferous Forest Image](images/0LOoQPF.png)
+![Snowy High Coniferous Forest Image](images/snowy-coniferous-forest-1.png)
 
 The Snowy High Coniferous Forest is nearly identical to the normal Snowy Coniferous Forest, but it has a much higher elevation than even the highest peaks of the Snowy Coniferous Wooded Hills.
 

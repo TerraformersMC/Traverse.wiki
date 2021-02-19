@@ -1,5 +1,5 @@
 # Coniferous Forest
-![Coniferous Forest Image](images/BNhythf.png)
+![Coniferous Forest Image](images/coniferous-forest.png)
 
 > But...sir...isn't the Taiga *already* a Coniferou--?
 
