@@ -1,8 +1,8 @@
 # Mini Jungle
 
-<img src="https://i.imgur.com/uEz7TAM.png" width="98.45%" title="Mini Jungle Image">
-<img src="https://i.imgur.com/8Y8bslt.png" width="49%" title="Mini Jungle Image">
-<img src="https://i.imgur.com/XNtOl7J.png" width="49%" title="Mini Jungle Image">
+<img src="images/uEz7TAM.png" width="98.45%" title="Mini Jungle Image">
+<img src="images/8Y8bslt.png" width="49%" title="Mini Jungle Image">
+<img src="images/XNtOl7J.png" width="49%" title="Mini Jungle Image">
 
 > It's sometimes not so mini.
 
@@ -19,6 +19,6 @@ The climate of the Mini Jungle is close to that of the [Jungle](https://minecraf
 ## Trivia
 The Mini Jungle is a biome inspired by a biome from the mod [Extra Biomes](https://web.archive.org/web/20170611062309/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279933-1-1-ssp-smp-extrabiomes-v1-51-discontinued), the Mini Jungle, which looked like this:
 
-<img src="https://i.imgur.com/pTHBAkH.jpg" width="400" title="Extra Biomes' Mini Jungle">
+<img src="images/pTHBAkH.jpg" width="400" title="Extra Biomes' Mini Jungle">
 
 > Image credit: Original Extra Biomes creator, MrFibre

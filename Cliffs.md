@@ -1,11 +1,11 @@
 # Cliffs
-![Cliffs Image](https://i.imgur.com/TUfmU5v.png)
+![Cliffs Image](images/TUfmU5v.png)
 
 > The Cliffs biome, or more formally, Clifford T. Raverse, was wildly misunderstood as a child, but soon overshadowed his peers. Compared to the Cliffs, Mountains are *nothing*.
 
 The Cliffs is a very tall mountain with an inner valley of [Rolling Hills](https://github.com/TerraformersMC/Traverse/wiki/Rolling-Hills). The Rolling Hills inside look like this:
 
-![Rolling Hills within Cliffs Image](https://i.imgur.com/hm96RE2.png)
+![Rolling Hills within Cliffs Image](images/hm96RE2.png)
 
 ## Generation
 The Cliffs generate most often in snowy climates, at around 4/5 the frequency of a [Snowy Taiga](https://minecraft.gamepedia.com/Snowy_taiga). Cliffs also generate in cool climates a little more than half (3/5) as often as a non-snowy [Taiga](https://minecraft.gamepedia.com/Taiga). Lastly, the Cliffs have a chance to generate in temperate climates slightly less than half (2/5) as often as [Dark Forests](https://minecraft.gamepedia.com/Dark_Forest) The biome generates in two parts:
