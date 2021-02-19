@@ -1,8 +1,6 @@
-# ![Terrestria banner](images/ezG6I1H.png)
+# ![Traverse banner](images/ezG6I1H.png)
 
-## Discord Server
-
-https://discord.gg/jEGF5fb
+Join our [discord server](https://discord.gg/jEGF5fb)!
 
 ## Biomes
 
