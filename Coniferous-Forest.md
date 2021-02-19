@@ -22,7 +22,7 @@ The High Coniferous Forest (`traverse:high_coniferous_forest`) generates 1/4 as 
 ## Climate
 The Coniferous Forest gets a substantial amount of rainfall which contributes to its deep green grass color.
 
-#### Also check out the [Snowy Coniferous Forest](https://github.com/TerraformersMC/Traverse/wiki/Snowy-Coniferous-Forest), which features snow!
+#### Also check out the [Snowy Coniferous Forest](Snowy-Coniferous-Forest), which features snow!
 
 ## Trivia
 The Coniferous Forest is a biome inspired by a biome from the mod [Extra Biomes](https://web.archive.org/web/20170611062309/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279933-1-1-ssp-smp-extrabiomes-v1-51-discontinued), the Temperate Rainforest, which looked like this:
