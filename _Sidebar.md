@@ -1,4 +1,4 @@
-# ![Traverse banner](images/ezG6I1H.png)
+# ![Traverse banner](images/banners/traverse.png)
 
 Join our [discord server](https://discord.gg/jEGF5fb)!
 

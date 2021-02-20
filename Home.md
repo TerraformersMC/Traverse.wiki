@@ -1,6 +1,6 @@
 # Welcome to the Traverse wiki!
 
-![Traverse banner](images/ezG6I1H.png)
+![Traverse banner](images/banners/traverse.png)
 
 Take a look at our following wiki pages, both for development and general information
 

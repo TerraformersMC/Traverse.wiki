@@ -6,7 +6,7 @@
 The Coniferous Forest biome is home to the Fir tree, a tall but thin tree with dark logs and leaves. Fir trees can vary greatly in height from about 15 to 30 blocks tall! The base Coniferous Forest biome has a moderate height, but the Coniferous Wooded Hills biome has a much higher elevation.
 
 ## High Coniferous Forest
-![High Coniferous Forest Image](images/3ILlLso.png)
+![High Coniferous Forest Image](images/high-coniferous-forest.png)
 
 The High Coniferous Forest is nearly identical to the normal Coniferous Forest, but it has a much higher elevation than even the highest peaks of the Coniferous Wooded Hills.
 

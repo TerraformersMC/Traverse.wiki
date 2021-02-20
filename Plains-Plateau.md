@@ -1,5 +1,5 @@
 # Plains Plateau
-![Plains Plateau Image](images/V9tz1NB.png)
+![Plains Plateau Image](images/plains-plateau.png)
 
 > *[extrudes plains vertically](https://www.youtube.com/watch?v=-BhKu3XXi7E&t=50)*
 
@@ -11,7 +11,7 @@ The Plains Plateau is basically a [Plains](https://minecraft.gamepedia.com/Plain
 The Rocky Edge biome transitions the height between the Plains Plateau and other biomes. Its height is substantially lower and is surfaced with [Stone](https://minecraft.gamepedia.com/Stone) and boulders. 
 
 ## Wooded Plateau
-![Wooded Plateau Image](images/D9F0LBl.png)
+![Wooded Plateau Image](images/wooded-plateau.png)
 
 The Wooded Plateau is a forest-like version of the Plains Plateau. The height is consistent with it, as is the grass color (unlike a [Forest](https://minecraft.gamepedia.com/Forest)).
 
